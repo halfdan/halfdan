@@ -24,11 +24,11 @@ Hi there, I'm Fabian, an open source contributor and software engineer. I have c
 
 #### 🔨 Latest Pull Requests I published
 
+- [Require elastix 0.11 (HTTPoison 3 / hackney 4) and bump to 2.4.0](https://github.com/Frameio/exlasticsearch/pull/40) on [Frameio/exlasticsearch](https://github.com/Frameio/exlasticsearch) (today)
+- [Support HTTPoison 3 (hackney 4) and release 0.11.0](https://github.com/werbitzky/elastix/pull/81) on [werbitzky/elastix](https://github.com/werbitzky/elastix) (today)
 - [feat: Add getters for boiler operating phase, heating device status](https://github.com/openviess/PyViCare/pull/920) on [openviess/PyViCare](https://github.com/openviess/PyViCare) (1 week ago)
 - [ViCare: add missing pellet boiler sensors](https://github.com/home-assistant/core/pull/187762) on [home-assistant/core](https://github.com/home-assistant/core) (1 month ago)
 - [Fix Elixir 1.19 warning](https://github.com/mroth/exmoji/pull/34) on [mroth/exmoji](https://github.com/mroth/exmoji) (2 years ago)
-- [Update emoji data and API](https://github.com/mroth/exmoji/pull/32) on [mroth/exmoji](https://github.com/mroth/exmoji) (2 years ago)
-- [Format code and lint in CI](https://github.com/mroth/exmoji/pull/31) on [mroth/exmoji](https://github.com/mroth/exmoji) (2 years ago)
 
 #### 📜 My recent blog posts
 
