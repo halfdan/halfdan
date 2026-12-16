@@ -6,6 +6,7 @@ Hi there, I'm Fabian, an open source contributor and software engineer. I have c
 
 #### 👷 Check out what I'm currently working on
 
+- [openviess/PyViCare](https://github.com/openviess/PyViCare) - Python Library to access Viessmann ViCare API (1 day ago)
 - [home-assistant/core](https://github.com/home-assistant/core) - :house_with_garden: Open source home automation that puts local control and privacy first. (1 month ago)
 - [halfdan/fabianbecker.eu](https://github.com/halfdan/fabianbecker.eu) -  (5 months ago)
 - [halfdan/dotfiles](https://github.com/halfdan/dotfiles) - My personal dotfiles used on my Mac and Linux machines (7 months ago)
@@ -20,13 +21,14 @@ Hi there, I'm Fabian, an open source contributor and software engineer. I have c
 
 #### 🔭 Latest releases I've contributed to
 
-- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), 5 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [home-assistant/core](https://github.com/home-assistant/core) ([2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2), 6 days ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [openviess/PyViCare](https://github.com/openviess/PyViCare) ([2.68.0](https://github.com/openviess/PyViCare/releases/tag/2.68.0), 1 week ago) - Python Library to access Viessmann ViCare API
 
 #### 🔨 Latest Pull Requests I published
 
-- [Group nodes by their app label](https://github.com/phoenixframework/phoenix_live_dashboard/pull/498) on [phoenixframework/phoenix_live_dashboard](https://github.com/phoenixframework/phoenix_live_dashboard) (1 day ago)
-- [Require elastix 0.11 (HTTPoison 3 / hackney 4) and bump to 2.4.0](https://github.com/Frameio/exlasticsearch/pull/40) on [Frameio/exlasticsearch](https://github.com/Frameio/exlasticsearch) (5 days ago)
-- [Support HTTPoison 3 (hackney 4) and release 0.11.0](https://github.com/werbitzky/elastix/pull/81) on [werbitzky/elastix](https://github.com/werbitzky/elastix) (5 days ago)
+- [Group nodes by their app label](https://github.com/phoenixframework/phoenix_live_dashboard/pull/498) on [phoenixframework/phoenix_live_dashboard](https://github.com/phoenixframework/phoenix_live_dashboard) (2 days ago)
+- [Require elastix 0.11 (HTTPoison 3 / hackney 4) and bump to 2.4.0](https://github.com/Frameio/exlasticsearch/pull/40) on [Frameio/exlasticsearch](https://github.com/Frameio/exlasticsearch) (6 days ago)
+- [Support HTTPoison 3 (hackney 4) and release 0.11.0](https://github.com/werbitzky/elastix/pull/81) on [werbitzky/elastix](https://github.com/werbitzky/elastix) (6 days ago)
 - [feat: Add getters for boiler operating phase, heating device status](https://github.com/openviess/PyViCare/pull/920) on [openviess/PyViCare](https://github.com/openviess/PyViCare) (1 week ago)
 - [ViCare: add missing pellet boiler sensors](https://github.com/home-assistant/core/pull/187762) on [home-assistant/core](https://github.com/home-assistant/core) (1 month ago)
 
