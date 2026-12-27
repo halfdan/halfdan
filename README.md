@@ -6,7 +6,7 @@ Hi there, I'm Fabian, an open source contributor and software engineer. I have c
 
 #### 👷 Check out what I'm currently working on
 
-- [home-assistant/core](https://github.com/home-assistant/core) - :house_with_garden: Open source home automation that puts local control and privacy first. (4 days ago)
+- [home-assistant/core](https://github.com/home-assistant/core) - :house_with_garden: Open source home automation that puts local control and privacy first. (5 days ago)
 - [openviess/PyViCare](https://github.com/openviess/PyViCare) - Python Library to access Viessmann ViCare API (1 week ago)
 - [halfdan/fabianbecker.eu](https://github.com/halfdan/fabianbecker.eu) -  (5 months ago)
 - [halfdan/dotfiles](https://github.com/halfdan/dotfiles) - My personal dotfiles used on my Mac and Linux machines (8 months ago)
