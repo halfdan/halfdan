@@ -21,8 +21,8 @@ Hi there, I'm Fabian, an open source contributor and software engineer. I have c
 
 #### 🔭 Latest releases I've contributed to
 
+- [openviess/PyViCare](https://github.com/openviess/PyViCare) ([2.70.1](https://github.com/openviess/PyViCare/releases/tag/2.70.1), today) - Python Library to access Viessmann ViCare API
 - [home-assistant/core](https://github.com/home-assistant/core) ([2027.1.0b0](https://github.com/home-assistant/core/releases/tag/2027.1.0b0), 1 day ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
-- [openviess/PyViCare](https://github.com/openviess/PyViCare) ([2.70.0](https://github.com/openviess/PyViCare/releases/tag/2.70.0), 2 weeks ago) - Python Library to access Viessmann ViCare API
 
 #### 🔨 Latest Pull Requests I published
 
