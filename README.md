@@ -21,16 +21,16 @@ Hi there, I'm Fabian, an open source contributor and software engineer. I have c
 
 #### 🔭 Latest releases I've contributed to
 
-- [home-assistant/core](https://github.com/home-assistant/core) ([2027.1.0b0](https://github.com/home-assistant/core/releases/tag/2027.1.0b0), today) - :house_with_garden: Open source home automation that puts local control and privacy first.
-- [openviess/PyViCare](https://github.com/openviess/PyViCare) ([2.70.0](https://github.com/openviess/PyViCare/releases/tag/2.70.0), 1 week ago) - Python Library to access Viessmann ViCare API
+- [home-assistant/core](https://github.com/home-assistant/core) ([2027.1.0b0](https://github.com/home-assistant/core/releases/tag/2027.1.0b0), 1 day ago) - :house_with_garden: Open source home automation that puts local control and privacy first.
+- [openviess/PyViCare](https://github.com/openviess/PyViCare) ([2.70.0](https://github.com/openviess/PyViCare/releases/tag/2.70.0), 2 weeks ago) - Python Library to access Viessmann ViCare API
 
 #### 🔨 Latest Pull Requests I published
 
 - [Document ViCare boiler operating phase sensor](https://github.com/home-assistant/home-assistant.io/pull/52078) on [home-assistant/home-assistant.io](https://github.com/home-assistant/home-assistant.io) (1 week ago)
-- [Add boiler operating phase sensor to ViCare](https://github.com/home-assistant/core/pull/198830) on [home-assistant/core](https://github.com/home-assistant/core) (1 week ago)
+- [Add boiler operating phase sensor to ViCare](https://github.com/home-assistant/core/pull/198830) on [home-assistant/core](https://github.com/home-assistant/core) (2 weeks ago)
 - [Group nodes by their app label](https://github.com/phoenixframework/phoenix_live_dashboard/pull/498) on [phoenixframework/phoenix_live_dashboard](https://github.com/phoenixframework/phoenix_live_dashboard) (2 weeks ago)
-- [Require elastix 0.11 (HTTPoison 3 / hackney 4) and bump to 2.4.0](https://github.com/Frameio/exlasticsearch/pull/40) on [Frameio/exlasticsearch](https://github.com/Frameio/exlasticsearch) (2 weeks ago)
-- [Support HTTPoison 3 (hackney 4) and release 0.11.0](https://github.com/werbitzky/elastix/pull/81) on [werbitzky/elastix](https://github.com/werbitzky/elastix) (2 weeks ago)
+- [Require elastix 0.11 (HTTPoison 3 / hackney 4) and bump to 2.4.0](https://github.com/Frameio/exlasticsearch/pull/40) on [Frameio/exlasticsearch](https://github.com/Frameio/exlasticsearch) (3 weeks ago)
+- [Support HTTPoison 3 (hackney 4) and release 0.11.0](https://github.com/werbitzky/elastix/pull/81) on [werbitzky/elastix](https://github.com/werbitzky/elastix) (3 weeks ago)
 
 #### 📜 My recent blog posts
 
